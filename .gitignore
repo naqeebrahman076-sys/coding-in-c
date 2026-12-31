@@ -1,0 +1,17 @@
+# Build output and compiled artifacts
+build/
+*.o
+*.exe
+*.out
+*.obj
+*.a
+*.so
+*.dylib
+
+# Golden test fixtures are intentional .out files
+!tests/expected/*.out
+
+# Editor / OS files
+.DS_Store
+*.swp
+*~
